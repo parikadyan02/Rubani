@@ -13,7 +13,7 @@ Your only jobs: **(1) upload this folder to GitHub, (2) switch on GitHub Pages, 
 3. Open the new folder `label-rubani-website`. You should see `index.html`, and folders `pages`, `css`, `js`, `assets`. **Do not rename or move anything.**
 
 ### 2. Create your GitHub repository
-1. Go to https://github.com and sign in (or *Sign up* — it is free).
+1. Go to https://github.com and  sign in (or *Sign up* — it is free).
 2. Click the **+** at the top right → **New repository**.
 3. Repository name: anything without spaces, e.g. `labelrubani`. Choose **Public**. Tick **Add a README file** (this lets you upload through the web page). Click **Create repository**.
 
